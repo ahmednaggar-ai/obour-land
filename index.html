@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>عبور لاند | تذوّق كل ما هو لذيذ</title>
+  <meta name="description" content="عبور لاند — رائدة صناعة الألبان في مصر: جبن أبيض، جبن مطبوخ، ألبان، عصائر وتصدير." />
+  <meta name="theme-color" content="#123F8C" />
+  <link rel="icon" type="image/png" href="assets/images/brand/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="is-loading">
+
+  <!-- ================= PRELOADER ================= -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <img class="preloader__logo" src="assets/images/brand/logo.png" alt="" />
+    <div class="preloader__bar"><span id="preloaderBar"></span></div>
+    <div class="preloader__count"><span id="preloaderCount">0</span>%</div>
+  </div>
+
+  <div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"></span></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <div class="topbar">
+      <div class="container topbar__inner">
+        <p><span class="topbar__dot"></span><span data-i18n="top.msg">منتجات ألبان طازجة يوميًا من قلب مصر</span></p>
+        <div class="topbar__links">
+          <a href="https://ir.obourland.com" target="_blank" rel="noopener" data-i18n="nav.ir">علاقات المستثمرين</a>
+          <a href="mailto:Sales@obourland.com">Sales@obourland.com</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container header__inner">
+      <a href="#home" class="logo" aria-label="Obour Land">
+        <img src="assets/images/brand/logo.png" alt="Obour Land — عبور لاند" width="500" height="245" />
+      </a>
+
+      <nav class="nav" aria-label="Main">
+        <a href="#home" class="nav__link" data-i18n="nav.home">الرئيسية</a>
+        <div class="nav__item has-mega">
+          <a href="#products" class="nav__link"><span data-i18n="nav.products">منتجاتنا</span><i class="caret"></i></a>
+          <div class="mega">
+            <div class="mega__grid">
+              <button class="mega__card" data-go="white-cheese"><img src="assets/images/categories/white-cheese.png" alt="" loading="lazy" /><b data-i18n="cat.white">الجبن الأبيض</b><small>35</small></button>
+              <button class="mega__card" data-go="processed-cheese"><img src="assets/images/categories/processed-cheese.png" alt="" loading="lazy" /><b data-i18n="cat.processed">الجبن المطبوخ</b><small>13</small></button>
+              <button class="mega__card" data-go="milk"><img src="assets/images/categories/milk.png" alt="" loading="lazy" /><b data-i18n="cat.milk">الألبان</b><small>9</small></button>
+              <button class="mega__card" data-go="juice"><img src="assets/images/categories/juice.png" alt="" loading="lazy" /><b data-i18n="cat.juice">العصائر</b><small>9</small></button>
+              <button class="mega__card" data-go="export"><img src="assets/images/categories/export.png" alt="" loading="lazy" /><b data-i18n="cat.export">التصدير</b><small>29</small></button>
+            </div>
+            <div class="mega__side">
+              <p data-i18n="mega.sub">العلامات الفرعية</p>
+              <button data-go="processed-cheese">Mafroda <span data-i18n="mega.mafroda">مفرودة</span></button>
+              <button data-go="export" data-sub="lovely">Lovely <span data-i18n="mega.export">تصدير</span></button>
+              <button data-go="export" data-sub="obour-garden">Obour Garden <span data-i18n="mega.export">تصدير</span></button>
+              <a href="https://obourland.com/wp-content/uploads/2024/09/Obour-land-catalog-1.pdf" target="_blank" rel="noopener" class="mega__cat" data-i18n="nav.catalog">حمّل الكتالوج ↓</a>
+            </div>
+          </div>
+        </div>
+        <a href="#about" class="nav__link" data-i18n="nav.about">من نحن</a>
+        <a href="#milk" class="nav__link" data-i18n="nav.milk">اللبن</a>
+        <a href="#export" class="nav__link" data-i18n="nav.export">التصدير</a>
+        <a href="#contact" class="nav__link" data-i18n="nav.contact">تواصل معنا</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="lang-btn" id="langBtn" type="button" aria-label="Switch language">EN</button>
+        <a href="tel:16347" class="hotline magnetic"><span class="hotline__pulse"></span><span>16347</span></a>
+        <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <nav>
+      <a href="#home" data-i18n="nav.home">الرئيسية</a>
+      <a href="#categories" data-i18n="nav.categories">الأقسام</a>
+      <a href="#products" data-i18n="nav.products">منتجاتنا</a>
+      <a href="#about" data-i18n="nav.about">من نحن</a>
+      <a href="#milk" data-i18n="nav.milk">اللبن</a>
+      <a href="#export" data-i18n="nav.export">التصدير</a>
+      <a href="#contact" data-i18n="nav.contact">تواصل معنا</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- ================= HERO SLIDER ================= -->
+    <section class="hero" id="home" aria-roledescription="carousel">
+      <!-- Slide 1 : Cheese -->
+      <article class="slide slide--cheese is-active" data-index="0">
+        <div class="slide__bg"></div>
+        <div class="container slide__grid">
+          <div class="slide__text">
+            <p class="slide__kicker"><span class="dot"></span><span data-i18n="s1.k">رائدة صناعة الألبان في مصر</span></p>
+            <h1 class="slide__title" data-split data-i18n="s1.t">تذوّق كل ما هو لذيذ</h1>
+            <p class="slide__sub" data-i18n="s1.s">تشكيلة واسعة من الجبن الأبيض والمطبوخ بطعم أصيل في كل لقمة — من مزارعنا إلى مائدتك.</p>
+            <div class="slide__cta">
+              <a href="#products" class="btn btn--primary magnetic"><span data-i18n="hero.cta1">اكتشف منتجاتنا</span><i class="btn__arrow">←</i></a>
+              <a href="#contact" class="btn btn--ghost magnetic" data-i18n="hero.cta2">تواصل معنا</a>
+            </div>
+          </div>
+          <div class="slide__art" aria-hidden="true">
+            <img class="layer l-board" src="assets/images/hero/23-64.png" alt="" data-depth="0.3" />
+            <img class="layer l-splash" src="assets/images/hero/layer-8.png" alt="" data-depth="0.8" />
+            <img class="layer l-main" src="assets/images/hero/groadsup-2.png" alt="" data-depth="0.5" />
+            <img class="layer l-leaf1" src="assets/images/hero/leafs-top.png" alt="" data-depth="1.6" />
+            <img class="layer l-leaf2" src="assets/images/hero/leafs-back.png" alt="" data-depth="1.2" />
+            <span class="badge-round" data-depth="0.9"><b>95+</b><small data-i18n="hero.products">منتج</small></span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Slide 2 : Milk -->
+      <article class="slide slide--milk" data-index="1">
+        <div class="slide__bg"></div>
+        <div class="container slide__grid">
+          <div class="slide__text">
+            <p class="slide__kicker"><span class="dot"></span><span data-i18n="s2.k">لبن عبور لاند</span></p>
+            <h2 class="slide__title" data-split data-i18n="s2.t">لبن طبيعي 100%</h2>
+            <p class="slide__sub" data-i18n="s2.s">طازج ونقي، غني بالفيتامينات والمعادن، ومن غير أي مواد حافظة.</p>
+            <div class="slide__cta">
+              <a href="#milk" class="btn btn--light magnetic"><span data-i18n="s2.cta">اعرف أكثر عن لبننا</span><i class="btn__arrow">←</i></a>
+            </div>
+          </div>
+          <div class="slide__art" aria-hidden="true">
+            <img class="layer l-splash2" src="assets/images/hero/layer-7.png" alt="" data-depth="0.9" />
+            <img class="layer l-main" src="assets/images/sections/milk-feature.png" alt="" data-depth="0.5" />
+            <span class="badge-round badge-round--sun" data-depth="1.1"><b>100%</b><small data-i18n="hero.natural">طبيعي</small></span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Slide 3 : Juice -->
+      <article class="slide slide--juice" data-index="2">
+        <div class="slide__bg"></div>
+        <div class="container slide__grid">
+          <div class="slide__text">
+            <p class="slide__kicker"><span class="dot"></span><span data-i18n="s3.k">عصائر عبور لاند</span></p>
+            <h2 class="slide__title" data-split data-i18n="s3.t">أفضل مشروب ليك</h2>
+            <p class="slide__sub" data-i18n="s3.s">عصائر منعشة بطعم الفاكهة الحقيقية — برتقال، مانجو، جوافة، كوكتيل وأكثر.</p>
+            <div class="slide__cta">
+              <button class="btn btn--primary magnetic" data-go="juice"><span data-i18n="s3.cta">شوف العصائر</span><i class="btn__arrow">←</i></button>
+            </div>
+          </div>
+          <div class="slide__art" aria-hidden="true">
+            <img class="layer l-orange-blur" src="assets/images/hero/orange-mid-blur.png" alt="" data-depth="2" />
+            <img class="layer l-main" src="assets/images/hero/group0-7.png" alt="" data-depth="0.5" />
+            <img class="layer l-orange-left" src="assets/images/hero/orange-left.png" alt="" data-depth="1.3" />
+            <img class="layer l-orange-right" src="assets/images/hero/right.png" alt="" data-depth="1.6" />
+            <img class="layer l-leafs-mid" src="assets/images/hero/leafs-mid.png" alt="" data-depth="1" />
+          </div>
+        </div>
+      </article>
+
+      <div class="hero__controls container">
+        <div class="hero__count"><b id="slideNow">01</b><span>/ 03</span></div>
+        <div class="hero__dots" id="heroDots">
+          <button aria-label="Slide 1" class="is-active"><i></i></button>
+          <button aria-label="Slide 2"><i></i></button>
+          <button aria-label="Slide 3"><i></i></button>
+        </div>
+        <div class="hero__arrows">
+          <button id="prevSlide" aria-label="Previous">→</button>
+          <button id="nextSlide" aria-label="Next">←</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MARQUEE ================= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span data-i18n="mq.1">طازج يوميًا</span><i>✦</i><span data-i18n="mq.2">بدون مواد حافظة</span><i>✦</i><span data-i18n="mq.3">صُنع في مصر</span><i>✦</i><span data-i18n="mq.4">غني بالفيتامينات</span><i>✦</i><span>Taste Everything Delicious</span><i>✦</i>
+        <span data-i18n="mq.1">طازج يوميًا</span><i>✦</i><span data-i18n="mq.2">بدون مواد حافظة</span><i>✦</i><span data-i18n="mq.3">صُنع في مصر</span><i>✦</i><span data-i18n="mq.4">غني بالفيتامينات</span><i>✦</i><span>Taste Everything Delicious</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ================= CATEGORIES ================= -->
+    <section class="section cats" id="categories">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <img class="title-leaf" src="assets/images/sections/title-leaf.svg" alt="" />
+          <p class="eyebrow" data-i18n="cats.eyebrow">أقسامنا</p>
+          <h2 class="section-title" data-i18n="cats.title">اختار القسم اللي يناسبك</h2>
+        </div>
+
+        <div class="cats__grid">
+          <button class="cat-card cat-card--xl" data-go="white-cheese" data-reveal style="--c:#123F8C">
+            <img src="assets/images/categories/white-cheese.png" alt="" loading="lazy" />
+            <span class="cat-card__body"><small>35 <span data-i18n="cat.items">منتج</span></small><b data-i18n="cat.white">الجبن الأبيض</b><i class="cat-card__go">←</i></span>
+          </button>
+          <button class="cat-card" data-go="processed-cheese" data-reveal style="--d:.08s;--c:#E8A400">
+            <img src="assets/images/categories/processed-cheese.png" alt="" loading="lazy" />
+            <span class="cat-card__body"><small>13 <span data-i18n="cat.items">منتج</span></small><b data-i18n="cat.processed">الجبن المطبوخ</b><i class="cat-card__go">←</i></span>
+          </button>
+          <button class="cat-card" data-go="milk" data-reveal style="--d:.16s;--c:#1E5EFF">
+            <img src="assets/images/categories/milk.png" alt="" loading="lazy" />
+            <span class="cat-card__body"><small>9 <span data-i18n="cat.items">منتج</span></small><b data-i18n="cat.milk">الألبان</b><i class="cat-card__go">←</i></span>
+          </button>
+          <button class="cat-card" data-go="juice" data-reveal style="--d:.08s;--c:#F2641E">
+            <img src="assets/images/categories/juice.png" alt="" loading="lazy" />
+            <span class="cat-card__body"><small>9 <span data-i18n="cat.items">منتج</span></small><b data-i18n="cat.juice">العصائر</b><i class="cat-card__go">←</i></span>
+          </button>
+          <button class="cat-card" data-go="export" data-sub="lovely" data-reveal style="--d:.16s;--c:#E31E24">
+            <img src="assets/images/categories/export-lovely.png" alt="" loading="lazy" />
+            <span class="cat-card__body"><small>8 <span data-i18n="cat.items">منتج</span></small><b>Lovely <em data-i18n="mega.export">تصدير</em></b><i class="cat-card__go">←</i></span>
+          </button>
+          <button class="cat-card" data-go="export" data-sub="obour-garden" data-reveal style="--d:.24s;--c:#2E9B48">
+            <img src="assets/images/categories/export-obour-garden.png" alt="" loading="lazy" />
+            <span class="cat-card__body"><small>21 <span data-i18n="cat.items">منتج</span></small><b>Obour Garden <em data-i18n="mega.export">تصدير</em></b><i class="cat-card__go">←</i></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__media" data-reveal>
+          <div class="about__blob"></div>
+          <img src="assets/images/sections/about.png" alt="منتجات عبور لاند" loading="lazy" class="about__img" />
+          <div class="about__badge"><b class="counter" data-to="95" data-suffix="+">0</b><span data-i18n="about.badge">منتج في 5 أقسام</span></div>
+        </div>
+        <div class="about__text">
+          <p class="eyebrow" data-reveal data-i18n="about.eyebrow">من نحن؟</p>
+          <h2 class="section-title" data-reveal data-i18n="about.title">من المزرعة المصرية… إلى كل بيت</h2>
+          <p class="lead" data-reveal data-i18n="about.lead">عبور لاند رائدة صناعة الألبان في مصر. نقدّم منتجات طازجة ومغذية للعائلات، وندعم المزارعين المحليين، ونلتزم بممارسات مستدامة.</p>
+          <p class="muted" data-reveal data-i18n="about.p">الابتكار والنزاهة ورفاهية المجتمع هي ما يحرّكنا في كل خطوة — من جمع اللبن وحتى وصوله لمائدتك.</p>
+
+          <div class="vm" data-reveal>
+            <div class="vm__tabs" role="tablist">
+              <button class="is-active" data-vm="0" data-i18n="about.visionT">رؤيتنا</button>
+              <button data-vm="1" data-i18n="about.missionT">رسالتنا</button>
+              <span class="vm__pill"></span>
+            </div>
+            <div class="vm__panes">
+              <p class="is-active" data-i18n="about.vision">أن نصبح من المبتكرين الرواد في صناعة الألبان عالميًا، ونُبرز تراث مصر في الألبان، ونمكّن المزارعين المحليين.</p>
+              <p data-i18n="about.mission">تقديم منتجات ألبان فاخرة منتجة محليًا، تضع الجودة والابتكار والاستدامة في المقدمة.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container stats">
+        <div class="stat" data-reveal><b class="counter" data-to="35">0</b><span data-i18n="cat.white">الجبن الأبيض</span></div>
+        <div class="stat" data-reveal style="--d:.08s"><b class="counter" data-to="13">0</b><span data-i18n="cat.processed">الجبن المطبوخ</span></div>
+        <div class="stat" data-reveal style="--d:.16s"><b class="counter" data-to="18">0</b><span data-i18n="stats.mj">ألبان وعصائر</span></div>
+        <div class="stat" data-reveal style="--d:.24s"><b class="counter" data-to="29">0</b><span data-i18n="stats.exp">منتج للتصدير</span></div>
+      </div>
+    </section>
+
+    <!-- ================= PRODUCTS ================= -->
+    <section class="section products" id="products">
+      <div class="container">
+        <div class="products__head">
+          <div data-reveal>
+            <p class="eyebrow" data-i18n="prod.eyebrow">منتجاتنا</p>
+            <h2 class="section-title" data-i18n="prod.title">اختار طعمك المفضل</h2>
+          </div>
+          <label class="search" data-reveal>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            <input id="search" type="search" data-i18n-ph="prod.search" placeholder="ابحث عن منتج…" />
+          </label>
+        </div>
+
+        <div class="filters" id="filters" role="tablist" data-reveal>
+          <button class="filter is-active" data-filter="all"><span data-i18n="f.all">الكل</span><small>95</small></button>
+          <button class="filter" data-filter="white-cheese"><span data-i18n="cat.white">الجبن الأبيض</span><small>35</small></button>
+          <button class="filter" data-filter="processed-cheese"><span data-i18n="cat.processed">الجبن المطبوخ</span><small>13</small></button>
+          <button class="filter" data-filter="milk"><span data-i18n="cat.milk">الألبان</span><small>9</small></button>
+          <button class="filter" data-filter="juice"><span data-i18n="cat.juice">العصائر</span><small>9</small></button>
+          <button class="filter" data-filter="export"><span data-i18n="cat.export">التصدير</span><small>29</small></button>
+          <span class="filters__pill" id="filterPill"></span>
+        </div>
+        <div class="subfilters" id="subfilters">
+          <button class="is-active" data-sub="" data-i18n="f.allExport">كل التصدير</button>
+          <button data-sub="lovely">Lovely</button>
+          <button data-sub="obour-garden">Obour Garden</button>
+        </div>
+
+        <div class="products__grid" id="productsGrid"></div>
+        <p class="products__empty" id="productsEmpty" data-i18n="prod.empty">مفيش منتجات مطابقة لبحثك.</p>
+        <div class="products__more">
+          <p class="products__meta" id="productsMeta"></p>
+          <button class="btn btn--ghost magnetic" id="loadMore"><span data-i18n="prod.more">عرض المزيد</span><i class="btn__arrow no-flip">↓</i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MILK ================= -->
+    <section class="section milk" id="milk">
+      <div class="milk__bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <p class="eyebrow eyebrow--light" data-i18n="milk.eyebrow">لبن عبور لاند</p>
+          <h2 class="section-title section-title--light" data-i18n="milk.title">غذاء صحي ولذيذ لكل يوم</h2>
+        </div>
+        <div class="milk__grid">
+          <ul class="milk__list">
+            <li data-reveal><i>🥛</i><div><h4 data-i18n="milk.f1">لبن كامل الدسم</h4><p data-i18n="milk.f1d">قوام غني وطعم أصيل.</p></div></li>
+            <li data-reveal style="--d:.1s"><i>🌿</i><div><h4 data-i18n="milk.f2">نقي وطازج</h4><p data-i18n="milk.f2d">من المزرعة مباشرة.</p></div></li>
+            <li data-reveal style="--d:.2s"><i>📦</i><div><h4 data-i18n="milk.f3">عبوة آمنة وسهلة</h4><p data-i18n="milk.f3d">تحفظ الطزاجة لآخر نقطة.</p></div></li>
+          </ul>
+          <div class="milk__center" data-reveal>
+            <img class="milk__splash" src="assets/images/hero/layer-8.png" alt="" aria-hidden="true" loading="lazy" />
+            <img class="milk__img" src="assets/images/sections/milk-feature.png" alt="لبن عبور لاند" loading="lazy" />
+            <span class="milk__drop d1"></span><span class="milk__drop d2"></span><span class="milk__drop d3"></span>
+          </div>
+          <ul class="milk__list milk__list--end">
+            <li data-reveal><i>💪</i><div><h4 data-i18n="milk.f4">غني بالفيتامينات</h4><p data-i18n="milk.f4d">وبالمعادن لصحة أقوى.</p></div></li>
+            <li data-reveal style="--d:.1s"><i>❤️</i><div><h4 data-i18n="milk.f5">لبن صحي</h4><p data-i18n="milk.f5d">مناسب للفطار وكل الوجبات.</p></div></li>
+            <li data-reveal style="--d:.2s"><i>🚫</i><div><h4 data-i18n="milk.f6">بدون مواد حافظة</h4><p data-i18n="milk.f6d">طبيعي كما يجب أن يكون.</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FEATURED STRIP ================= -->
+    <section class="featured section">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <p class="eyebrow" data-i18n="feat.eyebrow">الأكثر طلبًا</p>
+          <h2 class="section-title" data-i18n="feat.title">منتجات مميزة</h2>
+        </div>
+      </div>
+      <div class="strip" id="strip1"><div class="strip__track"></div></div>
+      <div class="strip strip--rev" id="strip2"><div class="strip__track"></div></div>
+    </section>
+
+    <!-- ================= EXPORT ================= -->
+    <section class="section export" id="export">
+      <div class="container">
+        <div class="export__head">
+          <div>
+            <p class="eyebrow eyebrow--light" data-reveal data-i18n="exp.eyebrow">التصدير</p>
+            <h2 class="section-title section-title--light" data-reveal data-i18n="exp.title">الطعم المصري… حول العالم</h2>
+          </div>
+          <p class="export__lead" data-reveal data-i18n="exp.lead">نصدّر منتجاتنا عبر علامتين تجاريتين مخصصتين للأسواق الخارجية، بنفس معايير الجودة التي تعرفها.</p>
+        </div>
+        <div class="export__grid">
+          <article class="brand-card tilt" data-reveal style="--c:#E31E24">
+            <div class="brand-card__media"><img src="assets/images/categories/export-lovely.png" alt="Lovely" loading="lazy" /></div>
+            <div class="brand-card__body">
+              <span class="brand-card__tag">Export</span>
+              <h3>Lovely</h3>
+              <p data-i18n="exp.lovely">جبن فيتا وكريمي وعصائر بتشكيلة مختارة للأسواق العالمية.</p>
+              <div class="brand-card__foot"><b><span class="counter" data-to="8">0</span> <small data-i18n="cat.items">منتج</small></b>
+                <button class="btn btn--light btn--sm" data-go="export" data-sub="lovely" data-i18n="cat.see">شوف المنتجات</button></div>
+            </div>
+          </article>
+          <article class="brand-card tilt" data-reveal style="--d:.15s;--c:#2E9B48">
+            <div class="brand-card__media"><img src="assets/images/categories/export-obour-garden.png" alt="Obour Garden" loading="lazy" /></div>
+            <div class="brand-card__body">
+              <span class="brand-card__tag">Export</span>
+              <h3>Obour Garden</h3>
+              <p data-i18n="exp.garden">أوسع تشكيلة من العصائر والألبان المنكّهة للتصدير.</p>
+              <div class="brand-card__foot"><b><span class="counter" data-to="21">0</span> <small data-i18n="cat.items">منتج</small></b>
+                <button class="btn btn--light btn--sm" data-go="export" data-sub="obour-garden" data-i18n="cat.see">شوف المنتجات</button></div>
+            </div>
+          </article>
+        </div>
+        <div class="export__cta" data-reveal>
+          <a href="mailto:m.export@obourland.com" class="btn btn--sun magnetic"><span data-i18n="exp.cta">تواصل مع فريق التصدير</span><i class="btn__arrow">←</i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CATALOGUE ================= -->
+    <section class="catalogue">
+      <div class="container">
+        <div class="catalogue__card" data-reveal>
+          <div class="catalogue__bubbles" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="catalogue__text">
+            <h2 data-i18n="catalog.title">كل منتجاتنا في كتالوج واحد</h2>
+            <p data-i18n="catalog.sub">حمّل الكتالوج الكامل واكتشف التشكيلة بالتفصيل.</p>
+            <a href="https://obourland.com/wp-content/uploads/2024/09/Obour-land-catalog-1.pdf" target="_blank" rel="noopener" class="btn btn--primary magnetic"><span data-i18n="catalog.cta">حمّل الكتالوج</span><i class="btn__arrow no-flip">↓</i></a>
+          </div>
+          <img class="catalogue__img" src="assets/images/categories/export.png" alt="" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow" data-i18n="contact.eyebrow">تواصل معنا</p>
+          <h2 class="section-title" data-i18n="contact.title">يسعدنا نسمع منك</h2>
+        </div>
+
+        <div class="contact__grid">
+          <div class="contact__info">
+            <a href="tel:16347" class="info-card info-card--big" data-reveal>
+              <span class="info-card__label" data-i18n="contact.hotline">الخط الساخن</span>
+              <b class="info-card__hot">16347</b>
+            </a>
+            <div class="info-card" data-reveal style="--d:.1s">
+              <span class="info-card__label" data-i18n="contact.address">العنوان</span>
+              <p data-i18n="contact.addressV">المنطقة الصناعية الأولى - شارع 3، العبور، القاهرة</p>
+            </div>
+            <div class="info-card" data-reveal style="--d:.2s">
+              <span class="info-card__label" data-i18n="contact.phones">خدمة العملاء</span>
+              <p dir="ltr" class="phones"><a href="tel:+201211318889">+20 121 131 8889</a><a href="tel:+201271926667">+20 127 192 6667</a><a href="tel:+201278862160">+20 127 886 2160</a></p>
+            </div>
+            <div class="info-card emails" data-reveal style="--d:.3s">
+              <span class="info-card__label" data-i18n="contact.emails">البريد الإلكتروني</span>
+              <ul>
+                <li><span data-i18n="contact.sales">المبيعات</span><a href="mailto:Sales@obourland.com">Sales@obourland.com</a></li>
+                <li><span data-i18n="contact.export">التصدير</span><a href="mailto:m.export@obourland.com">m.export@obourland.com</a></li>
+                <li><span data-i18n="contact.hr">الموارد البشرية</span><a href="mailto:HR@obourland.com">HR@obourland.com</a></li>
+                <li><span data-i18n="contact.ir">علاقات المستثمرين</span><a href="mailto:r.elghazaly@obourland.com">r.elghazaly@obourland.com</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <form class="form" id="contactForm" novalidate data-reveal>
+            <h3 data-i18n="form.title">ابعتلنا رسالة</h3>
+            <div class="field"><input id="fName" name="name" type="text" placeholder=" " required /><label for="fName" data-i18n="form.name">الاسم</label></div>
+            <div class="field"><input id="fEmail" name="email" type="email" placeholder=" " required /><label for="fEmail" data-i18n="form.email">البريد الإلكتروني</label></div>
+            <div class="field-row">
+              <div class="field"><input id="fPhone" name="phone" type="tel" placeholder=" " /><label for="fPhone" data-i18n="form.phone">رقم الهاتف</label></div>
+              <div class="field"><input id="fCompany" name="company" type="text" placeholder=" " /><label for="fCompany" data-i18n="form.company">الشركة</label></div>
+            </div>
+            <div class="field"><textarea id="fMsg" name="message" rows="5" placeholder=" " required></textarea><label for="fMsg" data-i18n="form.msg">رسالتك</label></div>
+            <button type="submit" class="btn btn--sun btn--block magnetic"><span data-i18n="form.send">إرسال الرسالة</span><i class="btn__arrow">←</i></button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer__wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0 60 C 240 120 480 0 720 60 S 1200 120 1440 60 V0 H0Z"/></svg>
+    </div>
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="footer__logo"><img src="assets/images/brand/logo.png" alt="Obour Land" loading="lazy" /></span>
+          <p data-i18n="footer.about">عبور لاند للصناعات الغذائية — رائدة صناعة الألبان في مصر. تذوّق كل ما هو لذيذ.</p>
+          <div class="socials">
+            <a href="https://www.facebook.com/ObourlandCom" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg></a>
+            <a href="https://www.instagram.com/obourland" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3"/></svg></a>
+            <a href="https://www.linkedin.com/company/obourland/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4 9h4v12H4zM6 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM10 9h4v2c.6-1 2-2.2 4-2.2 3 0 4 2 4 5.2V21h-4v-6c0-1.5-.5-2.5-1.8-2.5S14 13.5 14 15v6h-4z"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4 data-i18n="footer.cats">الأقسام</h4>
+          <ul>
+            <li><button data-go="white-cheese" data-i18n="cat.white">الجبن الأبيض</button></li>
+            <li><button data-go="processed-cheese" data-i18n="cat.processed">الجبن المطبوخ</button></li>
+            <li><button data-go="milk" data-i18n="cat.milk">الألبان</button></li>
+            <li><button data-go="juice" data-i18n="cat.juice">العصائر</button></li>
+            <li><button data-go="export" data-i18n="cat.export">التصدير</button></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.links">روابط</h4>
+          <ul>
+            <li><a href="#about" data-i18n="nav.about">من نحن</a></li>
+            <li><a href="#milk" data-i18n="nav.milk">اللبن</a></li>
+            <li><a href="https://ir.obourland.com" target="_blank" rel="noopener" data-i18n="nav.ir">علاقات المستثمرين</a></li>
+            <li><a href="https://obourland.com/wp-content/uploads/2024/09/Obour-land-catalog-1.pdf" target="_blank" rel="noopener" data-i18n="catalog.cta">حمّل الكتالوج</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">تواصل معنا</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.contact">تواصل</h4>
+          <ul>
+            <li><a href="tel:16347"><b>16347</b></a></li>
+            <li><a href="mailto:Sales@obourland.com">Sales@obourland.com</a></li>
+            <li data-i18n="contact.addressV">المنطقة الصناعية الأولى - شارع 3، العبور، القاهرة</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__big" aria-hidden="true">OBOUR<span>LAND</span></div>
+      <div class="footer__bottom">
+        <p>© <span id="year"></span> Obour Land — <span data-i18n="footer.rights">جميع الحقوق محفوظة</span></p>
+        <p>Taste Everything Delicious.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= QUICK VIEW ================= -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" data-close aria-label="Close">✕</button>
+      <div class="modal__media"><img id="modalImg" src="" alt="" /></div>
+      <div class="modal__body">
+        <span class="modal__tag" id="modalTag"></span>
+        <h3 id="modalTitle"></h3>
+        <p class="modal__size" id="modalSize"></p>
+        <p class="modal__desc" id="modalDesc"></p>
+        <div class="modal__actions">
+          <a class="btn btn--primary" href="#contact" data-close><span data-i18n="modal.order">اطلب الآن</span><i class="btn__arrow">←</i></a>
+          <div class="modal__nav">
+            <button id="modalPrev" aria-label="Previous">→</button>
+            <button id="modalNext" aria-label="Next">←</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">
+    <svg viewBox="0 0 48 48"><circle class="to-top__track" cx="24" cy="24" r="21"/><circle class="to-top__ring" id="toTopRing" cx="24" cy="24" r="21"/></svg>
+    <span>↑</span>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
